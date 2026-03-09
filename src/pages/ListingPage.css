@@ -1,0 +1,40 @@
+.listing-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.sidebar-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    align-self: flex-start;
+}
+
+.products-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.loading,
+.error {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.error {
+    color: #d32f2f;
+}
+
+@media (max-width: 992px) {
+    .listing-layout {
+        grid-template-columns: 1fr;
+    }
+}
